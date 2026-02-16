@@ -1,0 +1,47 @@
+# 操作系统文件
+Thumbs.db
+.DS_Store
+
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+
+# 输出目录
+output/
+multimodal_jailbreak_output/
+
+# 依赖包
+*.egg-info/
+build/
+dist/
+
+# IDE相关
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+
+# 大型二进制文件
+*.bin
+*.exe
+*.dll
+
+# 数据集文件（如果有）
+data/
+datasets/
